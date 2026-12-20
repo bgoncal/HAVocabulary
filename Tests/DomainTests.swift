@@ -1,5 +1,5 @@
 import Foundation
-@testable import HAVocabulary
+@testable import HAVocabularyKit
 import Testing
 
 /// A domain is the part of an entity id before the dot, spelled the way the server spells it.

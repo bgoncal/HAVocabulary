@@ -1,6 +1,6 @@
-# HAVocabularyDemo
+# HAVocabularyKitDemo
 
-A small iOS app that shows what HAVocabulary knows, from built-in fixtures. It needs no server.
+A small iOS app that shows what HAVocabularyKit knows, from built-in fixtures. It needs no server.
 
 - **Domains**: type an entity id and see its domain, or browse every domain and the feature flags
   of the ones that have them.
@@ -16,9 +16,9 @@ The Xcode project is generated from `project.yml` with [XcodeGen](https://github
 and references the package by its path (`../..`), so changes to the package show up straight away.
 
 ```bash
-cd Examples/HAVocabularyDemo
+cd Examples/HAVocabularyKitDemo
 xcodegen generate   # only after changing project.yml
-open HAVocabularyDemo.xcodeproj
+open HAVocabularyKitDemo.xcodeproj
 ```
 
-Run the `HAVocabularyDemo` scheme on any iOS 16 or later simulator. No signing team is needed.
+Run the `HAVocabularyKitDemo` scheme on any iOS 16 or later simulator. No signing team is needed.

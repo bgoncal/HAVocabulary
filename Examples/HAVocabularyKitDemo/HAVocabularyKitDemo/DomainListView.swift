@@ -1,4 +1,4 @@
-import HAVocabulary
+import HAVocabularyKit
 import SwiftUI
 
 /// Reads the domain of an entity id typed in, and lists every domain the package knows.

@@ -1,4 +1,4 @@
-@testable import HAVocabulary
+@testable import HAVocabularyKit
 import Testing
 
 /// An action is called by its name on the server, so a raw value is what reaches it.

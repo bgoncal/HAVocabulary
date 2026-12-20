@@ -1,4 +1,4 @@
-import HAVocabulary
+import HAVocabularyKit
 import SwiftUI
 
 /// A thermostat read with `ClimateControlState`: what it reports, what it can do, and a target

@@ -1,5 +1,5 @@
 import Foundation
-@testable import HAVocabulary
+@testable import HAVocabularyKit
 import Testing
 
 /// A climate entity read from its state and attributes, as `JSONSerialization` hands them over.

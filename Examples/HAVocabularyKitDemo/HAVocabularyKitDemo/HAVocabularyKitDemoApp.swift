@@ -1,7 +1,7 @@
 import SwiftUI
 
 @main
-struct HAVocabularyDemoApp: App {
+struct HAVocabularyKitDemoApp: App {
     var body: some Scene {
         WindowGroup {
             VocabularyHomeView()

@@ -1,4 +1,4 @@
-@testable import HAVocabulary
+@testable import HAVocabularyKit
 import SnapshotTesting
 import Testing
 

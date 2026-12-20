@@ -5,25 +5,25 @@ import PackageDescription
 /// feature flags of each kind of entity, as the server and the frontend spell them. Foundation only,
 /// so that anything that talks about entities can depend on it without taking on a database or a UI.
 let package = Package(
-    name: "HAVocabulary",
+    name: "HAVocabularyKit",
     platforms: [
         .iOS(.v16),
         .macOS(.v13),
         .watchOS(.v9),
     ],
     products: [
-        .library(name: "HAVocabulary", targets: ["HAVocabulary"]),
+        .library(name: "HAVocabularyKit", targets: ["HAVocabularyKit"]),
     ],
     dependencies: [
         // For the tests only, at the version the app resolves.
         .package(url: "https://github.com/pointfreeco/swift-snapshot-testing", exact: "1.19.7"),
     ],
     targets: [
-        .target(name: "HAVocabulary", path: "Sources"),
+        .target(name: "HAVocabularyKit", path: "Sources"),
         .testTarget(
-            name: "HAVocabularyTests",
+            name: "HAVocabularyKitTests",
             dependencies: [
-                "HAVocabulary",
+                "HAVocabularyKit",
                 .product(name: "SnapshotTesting", package: "swift-snapshot-testing"),
             ],
             path: "Tests",

@@ -1,4 +1,4 @@
-# HAVocabulary
+# HAVocabularyKit
 
 The words Home Assistant uses for its entities, as the server and the frontend spell them:
 
@@ -10,8 +10,11 @@ The words Home Assistant uses for its entities, as the server and the frontend s
 - a thermostat's modes and its controls' state (`ClimateHvacMode`, `ClimateControlState`).
 
 Foundation only, so anything that talks about entities can depend on it without a database or a UI framework.
-Built in the Home Assistant iOS app (`Sources/HAVocabulary` in home-assistant/iOS) and published to
-github.com/bgoncal/HAVocabulary.
+Used by the [Home Assistant app for Apple platforms](https://github.com/home-assistant/iOS) and developed here.
+
+```swift
+.package(url: "https://github.com/bgoncal/HAVocabularyKit.git", from: "0.2.0")
+```
 
 ## Tests
 
@@ -24,6 +27,6 @@ record them again after a deliberate change, run with `SNAPSHOT_TESTING_RECORD=a
 
 ## Demo
 
-`Examples/HAVocabularyDemo` is an app to browse the vocabulary: type an entity id to see its domain, turn a
-`supported_features` number into flags and back. Open `HAVocabularyDemo.xcodeproj` (or `xcodegen generate` from
+`Examples/HAVocabularyKitDemo` is an app to browse the vocabulary: type an entity id to see its domain, turn a
+`supported_features` number into flags and back. Open `HAVocabularyKitDemo.xcodeproj` (or `xcodegen generate` from
 its `project.yml`) and run it in a simulator.

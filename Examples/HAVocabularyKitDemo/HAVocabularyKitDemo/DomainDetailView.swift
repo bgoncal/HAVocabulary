@@ -1,4 +1,4 @@
-import HAVocabulary
+import HAVocabularyKit
 import SwiftUI
 
 /// One domain: how the server spells it, and the feature flags its entities can have.

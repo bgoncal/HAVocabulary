@@ -1,6 +1,6 @@
-import HAVocabulary
+import HAVocabularyKit
 
-/// The kinds of entity whose `supported_features` bits HAVocabulary spells out.
+/// The kinds of entity whose `supported_features` bits HAVocabularyKit spells out.
 enum FeatureKind: String, CaseIterable, Identifiable {
     case calendar
     case climate

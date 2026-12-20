@@ -1,4 +1,4 @@
-import HAVocabulary
+import HAVocabularyKit
 import SwiftUI
 
 /// The demo's first screen: one row per part of the vocabulary.
@@ -49,10 +49,10 @@ struct VocabularyHomeView: View {
                 } header: {
                     Text("Reading an entity")
                 } footer: {
-                    Text("Everything here comes from HAVocabulary and built-in fixtures. No server is needed.")
+                    Text("Everything here comes from HAVocabularyKit and built-in fixtures. No server is needed.")
                 }
             }
-            .navigationTitle("HAVocabulary")
+            .navigationTitle("HAVocabularyKit")
         }
     }
 }

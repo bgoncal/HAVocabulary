@@ -1,4 +1,4 @@
-@testable import HAVocabulary
+@testable import HAVocabularyKit
 import Testing
 
 /// The feature flags are the server's bits: a changed value would read every entity wrong.

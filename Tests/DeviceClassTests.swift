@@ -1,4 +1,4 @@
-@testable import HAVocabulary
+@testable import HAVocabularyKit
 import Testing
 
 /// A device class is an entity's `device_class` attribute, which the server writes in snake case.
